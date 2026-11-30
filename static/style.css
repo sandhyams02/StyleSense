@@ -1,0 +1,330 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: #fffaf6;
+    color: #292321;
+}
+
+/* Navigation */
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 22px 8%;
+    background: #fffaf6;
+}
+
+.logo {
+    font-size: 27px;
+    font-weight: 800;
+    color: #292321;
+}
+
+.logo span {
+    color: #c47d79;
+}
+
+nav a {
+    text-decoration: none;
+    color: #292321;
+    margin-left: 30px;
+    font-size: 14px;
+    font-weight: 500;
+}
+
+nav a:hover {
+    color: #c47d79;
+}
+
+/* Hero Section */
+
+.hero {
+    min-height: 570px;
+    padding: 80px 8%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+    background: #f4e8e1;
+}
+
+.hero-content {
+    max-width: 520px;
+}
+
+.tagline {
+    color: #bd7773;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    margin-bottom: 20px;
+}
+
+.hero h1 {
+    font-size: 55px;
+    line-height: 1.2;
+    font-weight: 800;
+}
+
+.hero h1 span {
+    color: #c47d79;
+}
+
+.description {
+    margin: 22px 0 30px;
+    color: #6d625e;
+    line-height: 1.8;
+    font-size: 15px;
+}
+
+.main-button {
+    display: inline-block;
+    background: #b87570;
+    color: white;
+    border: none;
+    border-radius: 7px;
+    padding: 15px 28px;
+    font-size: 14px;
+    font-weight: 600;
+    text-decoration: none;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.main-button:hover {
+    background: #965b57;
+    transform: translateY(-3px);
+}
+
+/* Fashion Card */
+
+.hero-image {
+    width: 380px;
+    height: 390px;
+    background: linear-gradient(145deg, #d9aaa0, #a76d69);
+    border-radius: 180px 180px 20px 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 30px;
+}
+
+.fashion-card {
+    text-align: center;
+    color: white;
+}
+
+.fashion-card span {
+    font-size: 55px;
+}
+
+.fashion-card h2 {
+    font-size: 30px;
+    margin: 15px 0;
+}
+
+.fashion-card p {
+    font-size: 13px;
+}
+
+/* Stylist Section */
+
+.stylist {
+    padding: 80px 8%;
+}
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.section-heading h2 {
+    font-size: 34px;
+    margin-bottom: 12px;
+}
+
+.section-heading p:last-child {
+    color: #81736e;
+    font-size: 14px;
+}
+
+/* Form */
+
+form {
+    max-width: 650px;
+    margin: auto;
+    padding: 40px;
+    background: white;
+    border-radius: 15px;
+    box-shadow: 0 8px 35px rgba(0, 0, 0, 0.07);
+}
+
+.form-group {
+    margin-bottom: 28px;
+}
+
+.form-group > label {
+    display: block;
+    font-weight: 600;
+    font-size: 14px;
+    margin-bottom: 12px;
+}
+
+select,
+input[type="number"] {
+    width: 100%;
+    padding: 14px;
+    border: 1px solid #e5d8d2;
+    border-radius: 7px;
+    background: #fffaf8;
+    font-family: inherit;
+    font-size: 14px;
+    outline: none;
+}
+
+select:focus,
+input[type="number"]:focus {
+    border-color: #bd7773;
+}
+
+/* Colour Options */
+
+.color-options {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.color-options label {
+    background: #f8eeea;
+    padding: 10px 15px;
+    border-radius: 20px;
+    font-size: 13px;
+    cursor: pointer;
+}
+
+.color-options input {
+    accent-color: #b87570;
+}
+
+/* Results */
+
+#results {
+    display: none;
+    max-width: 650px;
+    margin: 35px auto 0;
+    padding: 25px;
+    background: #f4e8e1;
+    border-radius: 12px;
+}
+
+#results h2 {
+    margin-bottom: 15px;
+}
+
+/* About */
+
+.about {
+    text-align: center;
+    padding: 65px 8%;
+    background: #f4e8e1;
+}
+
+.about h2 {
+    font-size: 30px;
+    margin-bottom: 15px;
+}
+
+.about p {
+    max-width: 550px;
+    margin: auto;
+    color: #6d625e;
+    line-height: 1.8;
+}
+
+/* Footer */
+
+footer {
+    text-align: center;
+    padding: 22px;
+    background: #292321;
+    color: white;
+    font-size: 12px;
+}
+
+/* Mobile Responsive */
+
+@media (max-width: 768px) {
+
+    header {
+        padding: 20px 5%;
+    }
+
+    nav a {
+        margin-left: 10px;
+        font-size: 12px;
+    }
+
+    .hero {
+        flex-direction: column;
+        text-align: center;
+        padding: 55px 6%;
+    }
+
+    .hero h1 {
+        font-size: 40px;
+    }
+
+    .hero-image {
+        width: 100%;
+        max-width: 350px;
+        height: 320px;
+    }
+
+    .stylist {
+        padding: 55px 5%;
+    }
+
+    form {
+        padding: 25px;
+    }
+
+    .section-heading h2 {
+        font-size: 27px;
+    }
+}
+
+.generated-outfit {
+    display: block;
+    width: 100%;
+    max-width: 450px;
+    margin: 25px auto;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.12);
+}
+
+#results {
+    line-height: 1.8;
+}
+
+#results p {
+    margin-bottom: 10px;
+}
+
+#results h3 {
+    margin-bottom: 15px;
+    color: #b87570;
+}
